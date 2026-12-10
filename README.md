@@ -35,7 +35,7 @@ T7Patch is required for this plugin to work correctly.
 - Modded maps and content continue to work normally.
 
 ## ⚙️ Features
-- **Compatible with the Feb 2026 game update**.
+- **Compatible with the Oct 2026 game update**.
 - **Works alongside T7Patch**.
 
 ## 👥 Credits
