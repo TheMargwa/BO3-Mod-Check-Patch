@@ -1,11 +1,6 @@
 <h1 align="center">BO3 Mod Check Bypass</h1>
 <p align="center"><b>Bypass BO3 Mod Integrity Check (Rank Up Plugin)</b></p>
 
-<p align="center">
-    <a href="http://dl.insanux.com/?mod=d450OtX36RP7m1I">
-        <img alt="Download" src="https://img.shields.io/badge/Download-Here-blue?style=for-the-badge">
-    </a>
-</p>
 
 ## 📦 Overview
 **BO3 Mod Check Bypass** is a plugin for *Call of Duty: Black Ops III* that patches the game in-memory to **bypass the mod integrity check**, allowing you to gain XP and rank up while playing with mods loaded.
